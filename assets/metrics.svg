@@ -16,33 +16,33 @@
 <text x="32" y="209" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#f38ba8">Languages across my public repositories</text>
 <text x="32" y="239" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">Java</text>
 <rect x="180" y="228" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="228" width="301.72" height="9.00" rx="4" fill="#cba6f7"/>
-<text x="691" y="239" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#cba6f7">61.6%</text>
+<rect x="180" y="228" width="300.13" height="9.00" rx="4" fill="#cba6f7"/>
+<text x="691" y="239" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#cba6f7">61.3%</text>
 <text x="32" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">TypeScript</text>
 <rect x="180" y="255" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="255" width="99.07" height="9.00" rx="4" fill="#f38ba8"/>
-<text x="691" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#f38ba8">20.2%</text>
+<rect x="180" y="255" width="98.55" height="9.00" rx="4" fill="#f38ba8"/>
+<text x="691" y="266" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#f38ba8">20.1%</text>
 <text x="32" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">Python</text>
 <rect x="180" y="282" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="282" width="42.59" height="9.00" rx="4" fill="#89b4fa"/>
-<text x="691" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#89b4fa">8.7%</text>
+<rect x="180" y="282" width="44.45" height="9.00" rx="4" fill="#89b4fa"/>
+<text x="691" y="293" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#89b4fa">9.1%</text>
 <text x="32" y="320" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">JavaScript</text>
 <rect x="180" y="309" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="309" width="31.64" height="9.00" rx="4" fill="#a6e3a1"/>
+<rect x="180" y="309" width="31.90" height="9.00" rx="4" fill="#a6e3a1"/>
 <text x="691" y="320" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#a6e3a1">6.5%</text>
 <text x="32" y="347" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">CSS</text>
 <rect x="180" y="336" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="336" width="7.35" height="9.00" rx="4" fill="#f9e2af"/>
+<rect x="180" y="336" width="7.37" height="9.00" rx="4" fill="#f9e2af"/>
 <text x="691" y="347" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#f9e2af">1.5%</text>
 <text x="32" y="374" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="400" fill="#cdd6f4">HTML</text>
 <rect x="180" y="363" width="490.00" height="9.00" rx="4" fill="#313244"/>
-<rect x="180" y="363" width="4.31" height="9.00" rx="4" fill="#94e2d5"/>
+<rect x="180" y="363" width="4.28" height="9.00" rx="4" fill="#94e2d5"/>
 <text x="691" y="374" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#94e2d5">0.9%</text>
 <text x="32" y="412" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#a6adc8">Share of code bytes; not a measure of proficiency. Forks excluded.</text>
 <text x="32" y="451" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="600" fill="#89b4fa">When I am active · UTC+7</text>
-<rect x="38" y="546.2777777777778" width="20.00" height="4.72" rx="4" fill="#cba6f7"/>
+<rect x="38" y="547.1363636363636" width="20.00" height="3.86" rx="4" fill="#cba6f7"/>
 <text x="38" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">00</text>
-<rect x="68" y="517.9444444444445" width="20.00" height="33.06" rx="4" fill="#cba6f7"/>
+<rect x="68" y="523.9545454545455" width="20.00" height="27.05" rx="4" fill="#cba6f7"/>
 <rect x="98" y="551.0" width="20.00" height="2.00" rx="4" fill="#cba6f7"/>
 <rect x="128" y="551.0" width="20.00" height="2.00" rx="4" fill="#cba6f7"/>
 <text x="128" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">03</text>
@@ -52,26 +52,26 @@
 <text x="218" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">06</text>
 <rect x="248" y="551.0" width="20.00" height="2.00" rx="4" fill="#f38ba8"/>
 <rect x="278" y="551.0" width="20.00" height="2.00" rx="4" fill="#89b4fa"/>
-<rect x="308" y="541.5555555555555" width="20.00" height="9.44" rx="4" fill="#89b4fa"/>
+<rect x="308" y="543.2727272727273" width="20.00" height="7.73" rx="4" fill="#89b4fa"/>
 <text x="308" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">09</text>
-<rect x="338" y="546.2777777777778" width="20.00" height="4.72" rx="4" fill="#89b4fa"/>
-<rect x="368" y="532.1111111111111" width="20.00" height="18.89" rx="4" fill="#89b4fa"/>
-<rect x="398" y="536.8333333333334" width="20.00" height="14.17" rx="4" fill="#a6e3a1"/>
+<rect x="338" y="547.1363636363636" width="20.00" height="3.86" rx="4" fill="#89b4fa"/>
+<rect x="368" y="539.4090909090909" width="20.00" height="11.59" rx="4" fill="#89b4fa"/>
+<rect x="398" y="539.4090909090909" width="20.00" height="11.59" rx="4" fill="#a6e3a1"/>
 <text x="398" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">12</text>
-<rect x="428" y="494.3333333333333" width="20.00" height="56.67" rx="4" fill="#a6e3a1"/>
-<rect x="458" y="470.72222222222223" width="20.00" height="80.28" rx="4" fill="#a6e3a1"/>
-<rect x="488" y="480.1666666666667" width="20.00" height="70.83" rx="4" fill="#a6e3a1"/>
+<rect x="428" y="531.6818181818181" width="20.00" height="19.32" rx="4" fill="#a6e3a1"/>
+<rect x="458" y="485.3181818181818" width="20.00" height="65.68" rx="4" fill="#a6e3a1"/>
+<rect x="488" y="504.6363636363636" width="20.00" height="46.36" rx="4" fill="#a6e3a1"/>
 <text x="488" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">15</text>
 <rect x="518" y="466.0" width="20.00" height="85.00" rx="4" fill="#f9e2af"/>
-<rect x="548" y="522.6666666666666" width="20.00" height="28.33" rx="4" fill="#f9e2af"/>
+<rect x="548" y="531.6818181818181" width="20.00" height="19.32" rx="4" fill="#f9e2af"/>
 <rect x="578" y="551.0" width="20.00" height="2.00" rx="4" fill="#f9e2af"/>
 <text x="578" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">18</text>
-<rect x="608" y="546.2777777777778" width="20.00" height="4.72" rx="4" fill="#f9e2af"/>
-<rect x="638" y="527.3888888888889" width="20.00" height="23.61" rx="4" fill="#94e2d5"/>
-<rect x="668" y="541.5555555555555" width="20.00" height="9.44" rx="4" fill="#94e2d5"/>
+<rect x="608" y="547.1363636363636" width="20.00" height="3.86" rx="4" fill="#f9e2af"/>
+<rect x="638" y="531.6818181818181" width="20.00" height="19.32" rx="4" fill="#94e2d5"/>
+<rect x="668" y="543.2727272727273" width="20.00" height="7.73" rx="4" fill="#94e2d5"/>
 <text x="668" y="573" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">21</text>
-<rect x="698" y="532.1111111111111" width="20.00" height="18.89" rx="4" fill="#94e2d5"/>
-<rect x="728" y="541.5555555555555" width="20.00" height="9.44" rx="4" fill="#94e2d5"/>
+<rect x="698" y="500.77272727272725" width="20.00" height="50.23" rx="4" fill="#94e2d5"/>
+<rect x="728" y="547.1363636363636" width="20.00" height="3.86" rx="4" fill="#94e2d5"/>
 <text x="32" y="605" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="400" fill="#a6adc8">Based on 100 latest available public events; all event types, not coding hours.</text>
-<text x="32" y="628" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">Updated 2026-11-28 10:53 UTC</text>
+<text x="32" y="628" font-family="Segoe UI,Arial,sans-serif" font-size="11" font-weight="400" fill="#a6adc8">Updated 2026-11-29 10:59 UTC</text>
 </svg>
