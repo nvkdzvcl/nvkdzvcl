@@ -49,7 +49,7 @@
 <g class="row" style="animation-delay:0.75s">
 <circle cx="31" cy="167" r="5" fill="#a6e3a1"/>
 <text x="45" y="172" font-size="14" font-weight="600" fill="#cdd6f4">Contributed to:</text>
-<text x="225" y="172" font-size="14" font-weight="700" fill="#a6e3a1">4</text>
+<text x="225" y="172" font-size="14" font-weight="700" fill="#a6e3a1">3</text>
 </g>
 <circle class="glow" cx="400" cy="105" r="48" fill="none" stroke="#cba6f7" stroke-width="2" stroke-opacity=".4"/>
 <circle cx="400" cy="105" r="40" fill="none" stroke="#313244" stroke-width="7"/>
