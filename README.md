@@ -1,6 +1,6 @@
 <p align="center">
-  <!-- Christmas banner; swap back to assets/header.svg after the holidays -->
-  <img src="assets/xmas.svg" alt="Merry Christmas from Catouis — a Christmas tree where every light is a day of my GitHub contributions" width="100%" />
+  <!-- Seasonal banner, switched daily by scripts/profile_banner.py: Christmas (Dec) · Tết · default header -->
+  <img src="assets/banner.svg" alt="Catouis — seasonal animated banner built from my GitHub contributions" width="100%" />
 </p>
 <p align="center">
   <img src="assets/pixel-desk.svg" alt="Catouis — pixel cat coding at a cozy midnight desk" width="100%" />

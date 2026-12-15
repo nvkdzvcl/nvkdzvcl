@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py]
+    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py, scripts/profile_tet.py, scripts/profile_banner.py, scripts/lunar.py]
 permissions:
   contents: write
 concurrency:
@@ -58,11 +58,18 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
+      - name: Generate Tết blossom tree
+        run: python3 scripts/profile_tet.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+      - name: Pick seasonal banner
+        run: python3 scripts/profile_banner.py
       - name: Publish infographic
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/metrics.svg assets/stats.svg assets/projects.svg assets/xmas.svg
+          git add assets/metrics.svg assets/stats.svg assets/projects.svg assets/xmas.svg assets/tet.svg assets/banner.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: update public profile infographic"
             git pull --rebase origin main
