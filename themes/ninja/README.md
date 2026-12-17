@@ -25,39 +25,10 @@
 <p align="center">
   <img src="assets/ninja/arsenal.svg" alt="Summoning scrolls: Claude, ChatGPT, Codex, Antigravity" width="100%" />
 </p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,java,cs,html,css,git,github,vscode&amp;theme=dark&amp;perline=10" alt="Python, TypeScript, JavaScript, Java, C#, HTML, CSS, Git, GitHub, VS Code" />
-</p>
 
 <img src="assets/ninja/divider.svg" alt="" width="100%" />
 
 <img src="assets/ninja/headers/stats.svg" alt="忍の能力 — abilities and chakra" width="100%" />
-
-<!-- Party Parrot parade · https://cultofthepartyparrot.com/ -->
-<p align="center">
-  <img src="https://cultofthepartyparrot.com/parrots/hd/githubparrot.gif" alt="githubparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/asyncparrot.gif" alt="asyncparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/60fpsparrot.gif" alt="60fpsparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/jumpingparrot.gif" alt="jumpingparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/opensourceparrot.gif" alt="opensourceparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/dealwithitnowparrot.gif" alt="dealwithitnowparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/hypnoparrotlight.gif" alt="hypnoparrotlight" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/databaseparrot.gif" alt="databaseparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/fixparrot.gif" alt="fixparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/laptop_parrot.gif" alt="laptop_parrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/spinningparrot.gif" alt="spinningparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/levitationparrot.gif" alt="levitationparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/meldparrot.gif" alt="meldparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/slomoparrot.gif" alt="slomoparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/moonwalkingparrot.gif" alt="moonwalkingparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/stableparrot.gif" alt="stableparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/scienceparrot.gif" alt="scienceparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/pirateparrot.gif" alt="pirateparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/footballparrot.gif" alt="footballparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/illuminatiparrot.gif" alt="illuminatiparrot" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/hypnoparrotdark.gif" alt="hypnoparrotdark" height="25" />
-  <img src="https://cultofthepartyparrot.com/parrots/hd/mustacheparrot.gif" alt="mustacheparrot" height="25" />
-</p>
 
 <p align="center">
   <img src="assets/ninja/stats.svg" alt="Ability radar, contribution streaks and chakra (activity in the last 30 days)" width="100%" />
@@ -80,31 +51,5 @@
 </p>
 
 <img src="assets/ninja/divider.svg" alt="" width="100%" />
-
-<details>
-<summary><b>🏙️ コードの街 — 開いて探検</b></summary>
-<br />
-
-<img src="profile-3d-contrib/profile-night-rainbow.svg" alt="Catouis's contribution calendar as a colorful city at night" width="100%" />
-
-</details>
-
-<details>
-<summary><b>🔎 裏側の記録 — 言語と活動</b></summary>
-<br />
-
-<p align="center"><img src="assets/metrics.svg" alt="Catouis's public repositories, code languages, and recent activity hours" width="700" /></p>
-
-<sub>言語はリポジトリの内容、活動はGitHubの公開データに基づきます。</sub>
-
-</details>
-
-<details>
-<summary>押すなよ 👀</summary>
-<br />
-
-<p align="center"><img src="assets/secret-cat.svg" alt="Secret unlocked! You found the secret. Now go ship something." width="800" /></p>
-
-</details>
 
 <img src="assets/ninja/footer.svg" alt="作り続ける。それが我が道。 — Catouis" width="100%" />
