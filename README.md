@@ -1,3 +1,4 @@
+<!-- Theme: ninja. Generated from themes/ninja/README.md by scripts/use_theme.py; edit that file instead. -->
 <p align="center">
   <!-- Seasonal banner, switched daily by scripts/profile_banner.py: Christmas (Dec) · Tết · ninja (rest of the year) -->
   <img src="assets/banner.svg" alt="CATOUIS — コードの里の忍. Animated banner: a ninja cat on a rooftop before a blood moon (seasonal: Christmas, Tết)" width="100%" />

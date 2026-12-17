@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py, scripts/profile_tet.py, scripts/profile_banner.py, scripts/lunar.py, scripts/profile_ninja.py, scripts/ninja_kit.py]
+    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py, scripts/profile_tet.py, scripts/profile_banner.py, scripts/lunar.py, scripts/profile_ninja.py, scripts/ninja_kit.py, scripts/profile_beasts.py, scripts/beast_kit.py, scripts/beast_banner.py, scripts/profile_data.py, scripts/use_theme.py, 'themes/**']
 permissions:
   contents: write
 concurrency:
@@ -68,13 +68,20 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
+      - name: Generate BYTE BEASTS theme
+        run: python3 scripts/profile_beasts.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
       - name: Pick seasonal banner
         run: python3 scripts/profile_banner.py
+      - name: Sync README from the active theme
+        run: python3 scripts/use_theme.py
       - name: Publish infographic
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/metrics.svg assets/stats.svg assets/projects.svg assets/xmas.svg assets/tet.svg assets/banner.svg assets/ninja
+          git add assets/metrics.svg assets/stats.svg assets/projects.svg assets/xmas.svg assets/tet.svg assets/banner.svg assets/ninja assets/beasts README.md themes/ACTIVE
           if ! git diff --cached --quiet; then
             git commit -m "chore: update public profile infographic"
             git pull --rebase origin main
