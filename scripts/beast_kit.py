@@ -107,6 +107,7 @@ _G = {
     '▶': ['#...', '##..', '###.', '####', '###.', '##..', '#...'],
     '▼': ['.....', '.....', '#####', '.###.', '..#..', '.....', '.....'],
     '✓': ['.....', '....#', '...##', '#.##.', '###..', '.#...', '.....'],
+    '♪': ['..##.', '..#.#', '..#..', '..#..', '.##..', '###..', '.#...'],
     '█': ['####', '####', '####', '####', '####', '####', '####'],
     '░': ['#.#.', '.#.#', '#.#.', '.#.#', '#.#.', '.#.#', '#.#.'],
 }
@@ -302,7 +303,7 @@ TRAINER_ROWS = [
     '.kmmeemmmmeemmk.',
     '.kmpmmmnnmmmpmk.',
     '..kmmmmmmmmmmk..',
-    '...kJbJJJJbJk...',
+    '...kJbJYYJbJk...',
     '..kJJbJwwJbJJk..',
     '..kmJbJJJJbJmk.m',
     '...kJJJJJJJJk.mm',
@@ -311,12 +312,13 @@ TRAINER_ROWS = [
     '..kRRRk..kRRRk..',
 ]
 TRAINER_PAL = {'k': '#2b2540', 'm': LAV, 'c': ORANGE, 'B': '#d9480f', 'w': '#ffffff', 'e': '#2b2540', 'p': PINK,
-               'n': '#f06595', 'J': BLUE, 'b': '#8d5524', 'P': '#343a40', 'R': '#e03131'}
+               'n': '#f06595', 'J': BLUE, 'b': '#8d5524', 'P': '#343a40', 'R': '#e03131', 'Y': '#ced4da'}
 TRAINER_W, TRAINER_H = 16, 18
 
 
-def trainer(s=5, x=0, y=0, extra=''):
-    return Canvas.from_rows(TRAINER_ROWS).svg(TRAINER_PAL, s, x, y, extra)
+def trainer(s=5, x=0, y=0, extra='', bell_color=None):
+    pal = dict(TRAINER_PAL, Y=bell_color) if bell_color else TRAINER_PAL
+    return Canvas.from_rows(TRAINER_ROWS).svg(pal, s, x, y, extra)
 
 
 PARTNER_NAMES = ['PROMPTAIL', 'COMMITAIL', 'DEPLOYFOX']
@@ -422,29 +424,74 @@ def bug(s=5, x=0, y=0, extra=''):
     return bug_canvas().svg(BUG_PAL, s, x, y, extra)
 
 
-DISK_ROWS = [
-    'bbbbbbbbbbbb.',
-    'bbbmmmmmmbbbb',
-    'bbbmmmkkmbbbb',
-    'bbbmmmkkmbbbb',
-    'bbbmmmmmmbbbb',
-    'bbbbbbbbbbbbb',
-    'bbwwwwwwwwwbb',
-    'bbwlllllllwbb',
-    'bbwwwwwwwwwbb',
-    'bbwlllllwwwbb',
-    'bbwwwwwwwwwbb',
-    'BBwwwwwwwwwBB',
-]
-DISK_PAL = {'b': '#3b5bdb', 'B': '#2b44a8', 'm': '#ced4da', 'k': '#11131c', 'w': '#fbfaf2', 'l': '#adb5bd'}
+# Cat Bell: Catouis's own capture item, a collar bell with a lavender bow and a keyhole slit; its metal follows the level.
+BELL_TIERS = [(0, 'ĐỒNG', {'b': '#d08c4b', 'h': '#f6d3a5', 'd': '#9c5a26'}),
+              (25, 'BẠC', {'b': '#c9ced6', 'h': '#ffffff', 'd': '#8a93a0'}),
+              (60, 'VÀNG', {'b': '#fcc419', 'h': '#fff3bf', 'd': '#e67700'})]
+BELL_W, BELL_H = 18, 19
 
 
-def disk(s=4, x=0, y=0, extra=''):
-    cv = Canvas.from_rows(DISK_ROWS)
-    big = Canvas(cv.w + 2, cv.h + 2)
-    big.px = {(px + 1, py + 1): c for (px, py), c in cv.px.items()}
-    big.outline('k')
-    return big.svg(DISK_PAL, s, x, y, extra)
+def bell_tier(level):
+    return [t for t in BELL_TIERS if level >= t[0]][-1]
+
+
+def bell_canvas():
+    cv = Canvas(BELL_W, BELL_H)
+    cv.ellipse(9, 11.4, 6.6, 6.2, 'b')                   # body
+    cv.rect(8, 3, 9, 4, 'b')                             # neck
+    cv.ellipse(9, 2.6, 1.9, 1.9, 'b')                    # loop
+    cv.put(8, 2, 'k')
+    cv.put(9, 2, 'k')
+    cv.tri([(2.4, 0.4), (8.4, 2.6), (2.4, 5.2)], 'r')    # bow
+    cv.tri([(15.6, 0.4), (9.6, 2.6), (15.6, 5.2)], 'r')
+    cv.put(8, 2, 'R')
+    cv.put(9, 2, 'R')
+    cv.ellipse(6.6, 9.0, 1.7, 1.4, 'h')                  # shine
+    cv.rect(8, 12, 9, 13, 'k')                           # keyhole slit
+    cv.rect(8, 14, 9, 16, 'k')
+    cv.put(7, 12, 'k')
+    cv.put(10, 12, 'k')
+    cv.outline('k')
+    cv.recolor('b', 'd', lambda x, y: y > 14 and (x < 6 or x > 11 or y > 16))
+    return cv
+
+
+def bell(level, s=4, x=0, y=0, extra=''):
+    pal = dict(bell_tier(level)[2], r=LAV, R='#9775fa', k='#1a1325')
+    return bell_canvas().svg(pal, s, x, y, extra)
+
+
+# Commit Capsule: a horizontal pill, lavender and neon halves, with a little screen in the middle.
+CAP_W, CAP_H = 22, 12
+CAP_PAL = {'L': '#b197fc', 'l': '#e5dbff', 'N': NEON, 'n': '#b2f2bb', 's': NIGHT, 'g': '#69db7c', 'k': '#1a1325'}
+
+
+def capsule_halves():
+    """Left (lavender) and right (neon) halves as separate canvases sharing one coordinate frame."""
+    full = Canvas(CAP_W, CAP_H)
+    full.ellipse(6, 6, 5, 5, 'L')
+    full.ellipse(16, 6, 5, 5, 'N')
+    full.rect(6, 1, 10, 10, 'L')
+    full.rect(11, 1, 15, 10, 'N')
+    full.rect(4, 2, 9, 2, 'l')
+    full.rect(12, 2, 17, 2, 'n')
+    full.rect(8, 4, 13, 7, 's')                          # screen
+    full.put(9, 5, 'g')
+    full.put(10, 6, 'g')
+    full.put(11, 5, 'g')
+    full.put(12, 4, 'g')
+    full.outline('k')
+    for yy in range(1, 11):                              # seam
+        full.put(10, yy, 'k') if full.px.get((10, yy)) not in ('s', 'g') else None
+    left, right = Canvas(CAP_W, CAP_H), Canvas(CAP_W, CAP_H)
+    left.px = {p: c for p, c in full.px.items() if p[0] <= 10}
+    right.px = {p: c for p, c in full.px.items() if p[0] > 10}
+    return left, right
+
+
+def capsule(s=3, x=0, y=0, extra=''):
+    left, right = capsule_halves()
+    return f'<g{extra}>' + left.svg(CAP_PAL, s, x, y) + right.svg(CAP_PAL, s, x, y) + '</g>'
 
 
 # ---------------------------------------------------------------- procedural beasts (one per repo)

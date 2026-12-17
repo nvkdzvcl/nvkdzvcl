@@ -19,7 +19,7 @@ from pathlib import Path
 import beast_banner
 from beast_kit import (BLUE, BOX, DIRT, DIRT_D, EDGE, GOLD, GRASS, GRASS_D, GRASS_DD, GRASS_L, LAV, NEON, NIGHT, ORANGE,
                        PARTNER_NAMES, PINK, RED, SKY_BOT, SKY_TOP, SOFT, TEXT, TRAINER_PAL, TRAINER_ROWS, Canvas, _n, bar,
-                       beast, cloud, disk, grass_tuft, mix, partner, partner_size, pbox, ptext, stepped, svg_open, text_width,
+                       beast, bell, bell_tier, BELL_W, BELL_H, capsule, cloud, grass_tuft, mix, partner, partner_size, pbox, ptext, stepped, svg_open, text_width,
                        trainer, type_chip, wrap, _glyph)
 from ninja_kit import exp_cdf
 from profile_data import load
@@ -35,6 +35,8 @@ STAGE = 1 + sum(TOTAL >= t for t in EVOS[1:])
 PNAME = PARTNER_NAMES[STAGE - 1]
 NEXT_EVO = EVOS[STAGE] if STAGE < 3 else None
 PLAYED = (D.now - D.created).days
+BELL_COLOR = bell_tier(LEVEL)[2]['b']
+TIER = bell_tier(LEVEL)[1]
 HEADER_INK = '#8f82c4'  # readable on both GitHub light and dark backgrounds
 esc = html.escape
 
@@ -96,7 +98,7 @@ ICONS = {
     'trainer': Canvas.from_rows(TRAINER_ROWS[:11]).svg(TRAINER_PAL, 2.6, 20, 22),
     'dex': Canvas.from_rows(BOOK).svg(ICON_PAL, 4, 22, 22),
     'stats': Canvas.from_rows(HEART).svg(ICON_PAL, 5, 22, 24),
-    'party': disk(3, 20, 20),
+    'party': capsule(2.2, 18, 28),
     'route': Canvas.from_rows(MAP).svg(ICON_PAL, 4, 22, 22),
 }
 HEADERS = {
@@ -127,10 +129,12 @@ PX, PY, PW, PH = 52, 100, 250, 236
 t.append(f'<clipPath id="pc"><rect x="{PX}" y="{PY}" width="{PW}" height="{PH}"/></clipPath><g clip-path="url(#pc)">'
          f'<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="url(#sky)"/>{cloud(PX + 20, PY + 24, 3)}{cloud(PX + 150, PY + 50, 3)}'
          f'<rect x="{PX}" y="{PY + PH - 64}" width="{PW}" height="64" fill="{GRASS}"/><rect x="{PX}" y="{PY + PH - 34}" width="{PW}" height="20" fill="{DIRT}"/>'
-         f'{trainer(8, PX + 20, PY + PH - 26 - 144)}')
+         f'{trainer(8, PX + 20, PY + PH - 26 - 144, bell_color=BELL_COLOR)}')
 ppw, pph = partner_size(STAGE, 3)
 t.append(partner(STAGE, 3, PX + PW - ppw - 4, PY + PH - 22 - pph) + '</g>')
 t.append(f'<rect x="{PX}" y="{PY}" width="{PW}" height="{PH}" fill="none" stroke="{EDGE}" stroke-width="4"/>')
+t.append(pbox(PX + PW - 92, PY + 8, 84, 92, inner=None, u=3) + bell(LEVEL, 3, PX + PW - 77, PY + 14)
+         + ptext(f'CHUÔNG {TIER}', PX + PW - 50, PY + 80, 1.4, TEXT, anchor='middle'))
 t.append(ptext(f'LV{LEVEL}', PX, PY + PH + 22, 3, TEXT) + bar(PX + 96, PY + PH + 20, PW - 96, LVL_FRAC, color=BLUE, label='EXP', size=2, h=16))
 fields = [('TÊN', 'CATOUIS'), ('QUÊ', 'KHÁNH HOÀ · VIỆT NAM'), ('NGHỀ', 'VIBE CODER · BẠN CỦA AI'), ('LỐI CHƠI', 'MÔ TẢ → BUILD → THỬ → SỬA'),
           ('NHIÊN LIỆU', 'TÒ MÒ · CÀ PHÊ · AI'), ('TÂM TRẠNG', 'HUHU (NHƯNG VẪN SHIP)'),
@@ -191,8 +195,8 @@ for i, (name, color, kind, move, note) in enumerate(DEX):
     g.append(ptext('CHIÊU:', x + 44, y + 196, 1.6, RED) + ptext(move, x + 44, y + 214, 1.6, TEXT))
     for j, line in enumerate(wrap(note, 24)[:3]):
         g.append(ptext(line, x + 44, y + 244 + j * 24, 1.6, SOFT))
-    g.append(f'<g transform="rotate(-8 {x + 210} {y + 304})">{disk(1.6, x + 150, y + 292)}'
-             f'{ptext("ĐÃ LƯU ✓", x + 180, y + 298, 1.6, "#2f9e44")}</g>')
+    g.append(f'<g transform="rotate(-8 {x + 210} {y + 304})">{capsule(1.6, x + 136, y + 294)}'
+             f'{ptext("ĐÃ LƯU ✓", x + 176, y + 298, 1.6, "#2f9e44")}</g>')
     g.append('</g>')
     dx.append(''.join(g))
 dx.append('</svg>')
@@ -261,7 +265,7 @@ for i in range(6):
     x, y = 18 + (i % 3) * (SW + GAP), 14 + (i // 3) * (SH + GAP)
     g = [f'<g opacity="0"><animate attributeName="opacity" values="0;1" dur=".3s" begin="{.2 + i * .12:.2f}s" fill="freeze"/>', pbox(x, y, SW, SH)]
     if i >= len(team):
-        g.append(disk(4, x + SW / 2 - 30, y + 60) + ptext('Ô TRỐNG', x + SW / 2, y + 140, 2.5, SOFT, anchor='middle') + '</g>')
+        g.append(capsule(4, x + SW / 2 - 44, y + 70, extra=' opacity=".45"') + ptext('Ô TRỐNG', x + SW / 2, y + 140, 2.5, SOFT, anchor='middle') + '</g>')
         pt.append(''.join(g))
         continue
     r = team[i]
@@ -381,7 +385,7 @@ rt.append('</svg>')
 write('route.svg', rt)
 
 # =========================================================================== divider
-dv = [svg_open(1200, 44, '', 'Divider: a strip of pixel grass with a floppy disk')]
+dv = [svg_open(1200, 44, '', 'Divider: a strip of pixel grass with a cat bell')]
 dv.append(f'<rect x="0" y="28" width="1200" height="4" fill="{GRASS_D}" opacity=".7"/>')
 for gx in range(10, 1190, 64):
     if abs(gx - 590) > 60:
@@ -389,7 +393,7 @@ for gx in range(10, 1190, 64):
 for fx in range(42, 1190, 128):
     if abs(fx - 600) > 70:
         dv.append(f'<rect x="{fx}" y="18" width="4" height="4" fill="{PINK if fx % 3 else GOLD}"/>')
-dv.append(disk(2, 586, 6) + '</svg>')
+dv.append(bell(LEVEL, 2, 600 - BELL_W, 4) + '</svg>')
 write('divider.svg', dv)
 
 # =========================================================================== footer (save screen)
@@ -405,7 +409,7 @@ fo.append(f'<rect x="90" y="100" width="500" height="20" fill="{EDGE}"/><rect x=
           f'<rect x="93" y="103" width="0" height="14" fill="{BLUE}"><animate attributeName="width" values="0;180;300;494" keyTimes="0;.3;.6;1" dur="2.6s" begin=".2s" fill="freeze"/></rect>')
 fo.append(ptext(f'LV{LEVEL} · {TOTAL} EXP · ĐÃ CHƠI {PLAYED} NGÀY', 90, 140, 2, SOFT))
 fo.append(ptext('ĐỪNG TẮT MÁY KHI ĐANG LƯU', 90, 162, 1.5, '#9a93b5'))
-fo.append(f'<g>{trainer(5, 820, 190 - 90)}</g>')
+fo.append(f'<g>{trainer(5, 820, 190 - 90, bell_color=BELL_COLOR)}</g>')
 fpw, fph = partner_size(STAGE, 4)
 fo.append('<g><animateTransform attributeName="transform" type="translate" values="0 0;0 0;0 -12;0 0" keyTimes="0;.6;.8;1" dur="1.2s" repeatCount="indefinite"/>'
           + partner(STAGE, 4, 920, 192 - fph) + '</g>')
