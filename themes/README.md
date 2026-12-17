@@ -5,7 +5,7 @@ The daily workflow regenerates the images for every theme, so switching always s
 
 | Theme | Folder | Images | Generator | Saved as |
 | --- | --- | --- | --- | --- |
-| Ninja — Japanese, cloaked cat before a blood moon | `themes/ninja` | `assets/ninja.svg`, `assets/ninja/` | `profile_ninja.py`, `build_ninja_banner.py`, `build_ninja_static.py` | tag `ninja-v1` |
+| Ninja — Japanese, cloaked cat before a blood moon | `themes/ninja` | `assets/ninja.svg`, `assets/ninja/` | `profile_ninja.py`, `build_ninja_banner.py`, `build_ninja_static.py` | tags `ninja-v1` (full), `ninja-v2` (trimmed) |
 | BYTE BEASTS — pixel monster RPG, Vietnamese | `themes/beasts` | `assets/beasts/` | `profile_beasts.py` (+ `beast_kit.py`, `beast_banner.py`) | tag `beasts-v1` |
 
 ## Switch theme
