@@ -1,6 +1,6 @@
 """Copy the seasonal banner to assets/banner.svg (the image the README shows).
 
-December -> Christmas contribution tree, Tết window (3 weeks before to Rằm tháng Giêng) -> Tết, else the default header.
+December -> Christmas contribution tree, Tết window (3 weeks before to Rằm tháng Giêng) -> Tết, else the ninja banner.
 Set BANNER_DATE=YYYY-MM-DD to test a specific day.
 """
 import datetime as dt
@@ -16,7 +16,7 @@ if today.month == 12:
 elif in_tet_season(today):
     source = 'assets/tet.svg'
 else:
-    source = 'assets/header.svg'
+    source = 'assets/ninja.svg'
 if os.environ.get('DRY_RUN'):
     print(f'{today}: {source}')
 else:
