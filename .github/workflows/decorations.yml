@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py, scripts/profile_tet.py, scripts/profile_banner.py, scripts/lunar.py, scripts/profile_ninja.py, scripts/ninja_kit.py, scripts/profile_beasts.py, scripts/beast_kit.py, scripts/beast_banner.py, scripts/profile_data.py, scripts/profile_slime.py, scripts/slime_kit.py, scripts/slime_banner.py, scripts/profile_pirate.py, scripts/pirate_kit.py, scripts/pirate_banner.py, scripts/pirate_log.py, scripts/use_theme.py, 'themes/**']
+    paths: [.github/workflows/decorations.yml, scripts/profile_metrics.py, scripts/profile_stats.py, scripts/profile_projects.py, scripts/profile_xmas.py, scripts/profile_tet.py, scripts/profile_banner.py, scripts/lunar.py, scripts/profile_ninja.py, scripts/ninja_kit.py, scripts/profile_beasts.py, scripts/beast_kit.py, scripts/beast_banner.py, scripts/profile_data.py, scripts/profile_slime.py, scripts/slime_kit.py, scripts/slime_banner.py, scripts/profile_pirate.py, scripts/pirate_kit.py, scripts/pirate_banner.py, scripts/pirate_log.py, scripts/profile_naruto.py, 'scripts/naruto_*.py', scripts/use_theme.py, 'themes/**']
 permissions:
   contents: write
 concurrency:
@@ -83,6 +83,12 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
+      - name: Generate Naruto theme
+        run: python3 scripts/profile_naruto.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_USER: ${{ github.repository_owner }}
+          NARUTO_BIRTHDAY: ${{ vars.NARUTO_BIRTHDAY }}
       - name: Pick seasonal banner
         run: python3 scripts/profile_banner.py
       - name: Sync README from the active theme
@@ -92,6 +98,7 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/metrics.svg assets/stats.svg assets/projects.svg assets/xmas.svg assets/tet.svg assets/banner.svg assets/ninja assets/beasts assets/slime assets/pirate themes/pirate/README.md README.md themes/ACTIVE
+          git add assets/naruto themes/naruto/README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update public profile infographic"
             git pull --rebase origin main
