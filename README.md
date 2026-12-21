@@ -1,44 +1,56 @@
-<!-- Theme: pirate. Generated from themes/pirate/README.md by scripts/use_theme.py; edit that file instead. -->
+<!-- Theme: ninja. Generated from themes/ninja/README.md by scripts/use_theme.py; edit that file instead. -->
 <p align="center">
-  <img src="assets/pirate/banner.svg" alt="CATOUIS • THE GRAND VOYAGE — Sunny ra khơi, vượt bão, gặp Kaido, Zoro, Sanji, Shanks và Luffy Gear 5." width="100%" />
+  <!-- Seasonal banner, switched daily by scripts/profile_banner.py: Christmas (Dec) · Tết · ninja (rest of the year) -->
+  <img src="assets/banner.svg" alt="CATOUIS — コードの里の忍. Animated banner: a ninja cat on a rooftop before a blood moon (seasonal: Christmas, Tết)" width="100%" />
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Noto+Serif+JP&amp;weight=700&amp;size=22&amp;duration=2800&amp;pause=1200&amp;color=FF7A18&amp;center=true&amp;vCenter=true&amp;width=640&amp;lines=%E3%83%90%E3%82%A4%E3%83%96%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E4%B8%AD%E3%80%82;AI%E3%81%A8%E5%85%B1%E3%81%AB%E3%80%81%E4%BD%9C%E3%82%8A%E7%B6%9A%E3%81%91%E3%82%8B%E3%80%82;%E5%87%BA%E3%81%97%E3%81%A6%E5%AD%A6%E3%81%B6%E3%80%81%E4%B8%80%E6%AD%A9%E3%81%9A%E3%81%A4%E3%80%82" alt="バイブコーディング中。AIと共に、作り続ける。出して学ぶ、一歩ずつ。" />
 </p>
 
 <p align="center">
-  <a href="https://github.com/nvkdzvcl"><img src="assets/pirate/captain.svg" alt="Nhật ký thuyền trưởng Catouis — Khánh Hòa, Việt Nam. Một triệu Berry cho mỗi đóng góp GitHub." width="100%" /></a>
+  <img src="https://komarev.com/ghpvc/?username=nvkdzvcl&amp;label=%E9%96%B2%E8%A6%A7%E6%95%B0&amp;color=ff7a18&amp;style=for-the-badge&amp;v=2" alt="Profile views" />
+  <a href="https://github.com/nvkdzvcl?tab=followers"><img src="https://img.shields.io/github/followers/nvkdzvcl?label=%E3%83%95%E3%82%A9%E3%83%AD%E3%83%AF%E3%83%BC&amp;style=for-the-badge&amp;color=d9302c&amp;labelColor=0b0a10&amp;logo=github" alt="Followers" /></a>
+  <a href="https://github.com/nvkdzvcl?tab=repositories"><img src="https://img.shields.io/github/stars/nvkdzvcl?label=%E3%82%B9%E3%82%BF%E3%83%BC&amp;style=for-the-badge&amp;color=ffd43b&amp;labelColor=0b0a10&amp;affiliations=OWNER" alt="Stars" /></a>
 </p>
 
-<p align="center">
-  <img src="assets/pirate/haki.svg" alt="Ba sắc Haki — ngày hoạt động, kỷ lục chuỗi ngày và pull request đã hợp nhất." width="100%" />
-</p>
+<img src="assets/ninja/headers/file.svg" alt="忍者登録証 — ninja file" width="100%" />
 
 <p align="center">
-  <img src="assets/pirate/crew.svg" alt="Đồng đội AI — Claude, ChatGPT, Codex và Antigravity." width="100%" />
+  <img src="assets/ninja/file.svg" alt="忍者登録証: Catouis — vibe coder building with AI. Approach: describe, build, try, improve. Learning by shipping, one step at a time." width="100%" />
 </p>
 
-<p align="center">
-  <img src="assets/pirate/fruits.svg" alt="Trái ác quỷ — những ngôn ngữ dùng nhiều nhất theo dung lượng mã nguồn ở các kho công khai." width="100%" />
-</p>
+<img src="assets/ninja/divider.svg" alt="" width="100%" />
+
+<img src="assets/ninja/headers/arsenal.svg" alt="召喚の巻 — AI partners and weapons" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/nvkdzvcl?tab=repositories"><img src="assets/pirate/chart.svg" alt="Hải đồ dự án — các chặng trên Grand Line. Mở danh sách kho mã." width="100%" /></a>
+  <img src="assets/ninja/arsenal.svg" alt="Summoning scrolls: Claude, ChatGPT, Codex, Antigravity" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/nvkdzvcl/RAG"><img src="assets/pirate/port-1.svg" alt="RAG trên GitHub" width="32%" /></a>
-  <a href="https://github.com/nvkdzvcl/CGV-FE-USER"><img src="assets/pirate/port-2.svg" alt="CGV-FE-USER trên GitHub" width="32%" /></a>
-  <a href="https://github.com/nvkdzvcl/CGV-FE-ADMIN"><img src="assets/pirate/port-3.svg" alt="CGV-FE-ADMIN trên GitHub" width="32%" /></a>
-</p>
+<img src="assets/ninja/divider.svg" alt="" width="100%" />
+
+<img src="assets/ninja/headers/stats.svg" alt="忍の能力 — abilities and chakra" width="100%" />
 
 <p align="center">
-  <a href="https://github.com/nvkdzvcl/DACN_RAG"><img src="assets/pirate/port-4.svg" alt="DACN_RAG trên GitHub" width="32%" /></a>
-  <a href="https://github.com/nvkdzvcl/SWE_Lab"><img src="assets/pirate/port-5.svg" alt="SWE_Lab trên GitHub" width="32%" /></a>
-  <a href="https://github.com/nvkdzvcl/QuanLyKhuPho"><img src="assets/pirate/port-6.svg" alt="QuanLyKhuPho trên GitHub" width="32%" /></a>
+  <img src="assets/ninja/stats.svg" alt="Ability radar, contribution streaks and chakra (activity in the last 30 days)" width="100%" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/nvkdzvcl#year-list-container"><img src="assets/pirate/ocean.svg" alt="Biển đóng góp — mỗi ô là một ngày trong 12 tháng qua." width="100%" /></a>
-</p>
+<img src="assets/ninja/divider.svg" alt="" width="100%" />
+
+<img src="assets/ninja/headers/missions.svg" alt="任務板 — mission board" width="100%" />
 
 <p align="center">
-  <img src="assets/pirate/footer.svg" alt="Hẹn gặp lại trên Grand Line! Băng Mũ Rơm cùng Catouis." width="100%" />
+  <a href="https://github.com/nvkdzvcl?tab=repositories"><img src="assets/ninja/missions.svg" alt="Mission board: pinned and recently updated repositories" width="100%" /></a>
 </p>
+
+<img src="assets/ninja/divider.svg" alt="" width="100%" />
+
+<img src="assets/ninja/headers/rooftops.svg" alt="屋根を駆ける — running across the rooftops" width="100%" />
+
+<p align="center">
+  <img src="assets/ninja/rooftops.svg" alt="One house per week of contributions; a ninja cat leaps across the rooftops" width="100%" />
+</p>
+
+<img src="assets/ninja/divider.svg" alt="" width="100%" />
+
+<img src="assets/ninja/footer.svg" alt="作り続ける。それが我が道。 — Catouis" width="100%" />
