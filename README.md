@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nvkdzvcl"><img src="assets/naruto/file.svg" alt="Catouis · @nvkdzvcl · Chūnin · 1295 đóng góp · AI, Python, RAG" width="100%" /></a>
+  <a href="https://github.com/nvkdzvcl"><img src="assets/naruto/file.svg" alt="Catouis · @nvkdzvcl · Chūnin · 1296 đóng góp · AI, Python, RAG" width="100%" /></a>
 </p>
 
 <p align="center">
@@ -34,5 +34,5 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nvkdzvcl?tab=overview#year-list-container"><img src="assets/naruto/village.svg" alt="Làng Lá về đêm · 949 đóng góp trong 12 tháng. Mỗi ô cửa là một ngày." width="100%" /></a>
+  <a href="https://github.com/nvkdzvcl?tab=overview#year-list-container"><img src="assets/naruto/village.svg" alt="Làng Lá về đêm · 950 đóng góp trong 12 tháng. Mỗi ô cửa là một ngày." width="100%" /></a>
 </p>
